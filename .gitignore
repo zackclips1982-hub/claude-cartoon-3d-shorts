@@ -1,0 +1,6 @@
+node_modules/
+out/
+whisper/
+_hear*
+*.log
+films/*/voice.*

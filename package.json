@@ -1,0 +1,19 @@
+{
+  "name": "cartoon-3d-shorts",
+  "private": true,
+  "description": "Claude skill: a story and a voice become a cartoon short in a 3D world",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "@fontsource/libre-franklin": "5.2.8",
+    "esbuild": "0.28.1",
+    "postprocessing": "6.36.4",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.169.0",
+    "typescript": "5.6.3"
+  }
+}
