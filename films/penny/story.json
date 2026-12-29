@@ -1,0 +1,21 @@
+{
+  "title": "Why A Penny Fixes The Clock",
+  "shape": "laughed at",
+  "subject": "machines",
+  "facts": [
+    {
+      "say": "Old pennies on the pendulum adjust the Great Clock; one penny changes it by 0.4 seconds a day",
+      "sources": [
+        "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/great-clock-facts/",
+        "https://en.wikipedia.org/wiki/Big_Ben"
+      ]
+    },
+    {
+      "say": "A coin on the pendulum lifts its centre of mass, so it swings a little faster",
+      "sources": [
+        "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/great-clock-facts/",
+        "https://en.wikipedia.org/wiki/Pendulum_clock"
+      ]
+    }
+  ]
+}
